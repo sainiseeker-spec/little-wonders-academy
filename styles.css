@@ -332,3 +332,14 @@ h1 em, .campus-copy h2 em, .contact-panel h2 em { color: #3f7968; }
 .contact-item:hover { background: #fffdf6; }
 .site-footer { border-top-color: #e9dfc9; background: #f4efdf; }.footer-bottom { border-top-color: #e6dcc5; }
 .back-to-top { background: #39796d; box-shadow: 0 8px 20px rgba(57,121,109,.24); }
+
+/* School logo */
+.school-logo { display: block; width: 88px; height: 48px; flex: 0 0 auto; object-fit: contain; border-radius: 5px; }
+.footer-brand .school-logo { width: 108px; height: 59px; }
+@media (min-width: 761px) and (max-width: 1050px) {
+  .site-header .brand-copy { display: none; }
+}
+@media (max-width: 760px) {
+  .site-header .school-logo { width: 64px; height: 35px; }
+  .footer-brand .school-logo { width: 82px; height: 45px; }
+}
